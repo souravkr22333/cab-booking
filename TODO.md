@@ -1,0 +1,3 @@
+- [x] Update the "/users/me" route to explicitly return a dictionary with user data.
+- [x] Add a "/auth/me" route in the auth router that returns the current user data.
+- [x] Update the frontend to call '/auth/me' instead of '/users/me'.
